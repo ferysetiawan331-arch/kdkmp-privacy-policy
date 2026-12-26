@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — KDMP Urung Pane</title>
+  <meta name="description" content="Kebijakan Privasi resmi aplikasi Android KDMP Urung Pane (Koperasi Desa Merah Putih Urung Pane). Memenuhi standar transparansi dan verifikasi Google Play Store." />
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #c62828;
+      --primary-dark: #991b1b;
+      --accent: #1565c0;
+      --accent-soft: #e8f1fd;
+      --success: #15803d;
+      --success-soft: #dcfce7;
+      --warn-soft: #fef3c7;
+      --warn-text: #92400e;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-soft: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #263244;
+        --primary: #ef5350;
+        --primary-dark: #f87171;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.14);
+        --success: #4ade80;
+        --success-soft: rgba(34, 197, 94, 0.14);
+        --warn-soft: rgba(245, 158, 11, 0.16);
+        --warn-text: #fcd34d;
+        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .topbar {
+      background: linear-gradient(135deg, #b71c1c 0%, #c62828 45%, #1565c0 100%);
+      color: #ffffff;
+      padding: 40px 20px 56px;
+      position: relative;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: rgba(15, 23, 42, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.85);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .lang-btn.active {
+      background: #ffffff;
+      color: #b71c1c;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.65rem, 3.2vw, 2.3rem);
+      line-height: 1.25;
+      font-weight: 800;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 720px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 0.98rem;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: -30px auto 48px;
+      padding: 0 16px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .meta-item {
+      padding: 8px 10px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .meta-value {
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .toc a {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+
+    .toc a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .card h3 {
+      margin: 16px 0 8px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .callout {
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin: 14px 0;
+      font-size: 0.93rem;
+    }
+
+    .callout-success {
+      background: var(--success-soft);
+      border: 1px solid rgba(21, 128, 61, 0.25);
+      color: var(--text);
+    }
+
+    .callout-warn {
+      background: var(--warn-soft);
+      border: 1px solid rgba(217, 119, 6, 0.25);
+      color: var(--warn-text);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 10px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-soft);
+      color: var(--text);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .contact-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .contact-tile {
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+
+    .contact-tile strong {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding: 12px 16px 36px;
+    }
+
+    [data-lang="en"] {
+      display: none;
+    }
+
+    body.lang-en [data-lang="id"] {
+      display: none;
+    }
+
+    body.lang-en [data-lang="en"] {
+      display: block;
+    }
+
+    body.lang-en span[data-lang="en"],
+    body.lang-en a[data-lang="en"],
+    body.lang-en strong[data-lang="en"] {
+      display: inline;
+    }
+
+    body.lang-en .meta-label[data-lang="en"] {
+      display: block;
+    }
+
+    body.lang-en .toc a[data-lang="en"] {
+      display: inline-block;
+    }
+
+    body.lang-en li[data-lang="en"] {
+      display: list-item;
+    }
+
+    body.lang-en tr[data-lang="en"] {
+      display: table-row;
+    }
+
+    @media (max-width: 600px) {
+      .topbar {
+        padding: 28px 16px 46px;
+      }
+      .card {
+        padding: 18px;
+      }
+    }
+
+    @media print {
+      .lang-toggle, .toc {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .card, .meta-grid {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <span class="badge">KDMP Urung Pane · Official Privacy Policy</span>
+        <div class="lang-toggle" role="group" aria-label="Pilih Bahasa">
+          <button type="button" class="lang-btn active" id="btn-id" onclick="setLang('id')">Bahasa Indonesia</button>
+          <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <h1 data-lang="id">Kebijakan Privasi</h1>
+      <h1 data-lang="en">Privacy Policy</h1>
+
+      <p class="subtitle" data-lang="id">
+        Transparansi pengelolaan data pribadi pengguna aplikasi Android <strong>KDMP Urung Pane</strong> (Koperasi Desa Merah Putih Urung Pane).
+      </p>
+      <p class="subtitle" data-lang="en">
+        Transparent personal data practices for the <strong>KDMP Urung Pane</strong> Android application (Koperasi Desa Merah Putih Urung Pane).
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="meta-grid" aria-label="Informasi Aplikasi">
+      <div class="meta-item">
+        <span class="meta-label" data-lang="id">Nama Aplikasi</span>
+        <span class="meta-label" data-lang="en">Application Name</span>
+        <span class="meta-value">KDMP Urung Pane</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label" data-lang="id">ID Paket Android</span>
+        <span class="meta-label" data-lang="en">Android Package ID</span>
+        <span class="meta-value">com.aistudio.kopdes.rkpwzm</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label" data-lang="id">Developer / Penerbit</span>
+        <span class="meta-label" data-lang="en">Developer / Publisher</span>
+        <span class="meta-value">Pengurus KDMP Urung Pane (Fery Setiawan)</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label" data-lang="id">Email Kontak Aktif</span>
+        <span class="meta-label" data-lang="en">Contact Email</span>
+        <span class="meta-value"><a href="mailto:ferysetiawan331@gmail.com">ferysetiawan331@gmail.com</a></span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label" data-lang="id">Tanggal Berlaku</span>
+        <span class="meta-label" data-lang="en">Effective Date</span>
+        <span class="meta-value">26 Desember 2026 (v1.0)</span>
+      </div>
+    </section>
+
+    <nav class="toc" aria-label="Daftar Isi">
+      <a href="#ringkasan" data-lang="id">1. Ringkasan</a>
+      <a href="#ringkasan" data-lang="en">1. Overview</a>
+      <a href="#data-dikumpulkan" data-lang="id">2. Data Dikumpulkan</a>
+      <a href="#data-dikumpulkan" data-lang="en">2. Data Collected</a>
+      <a href="#izin-perangkat" data-lang="id">3. Izin Perangkat</a>
+      <a href="#izin-perangkat" data-lang="en">3. Permissions</a>
+      <a href="#pihak-ketiga" data-lang="id">4. Layanan Pihak Ketiga</a>
+      <a href="#pihak-ketiga" data-lang="en">4. Third Parties</a>
+      <a href="#keamanan" data-lang="id">5. Keamanan Data</a>
+      <a href="#keamanan" data-lang="en">5. Security</a>
+      <a href="#hak-pengguna" data-lang="id">6. Ekspor &amp; Hapus Akun</a>
+      <a href="#hak-pengguna" data-lang="en">6. Export &amp; Deletion</a>
+      <a href="#kontak" data-lang="id">7. Kontak &amp; Pembaruan</a>
+      <a href="#kontak" data-lang="en">7. Contact &amp; Updates</a>
+    </nav>
+
+    <!-- 1. Ringkasan -->
+    <article class="card" id="ringkasan">
+      <h2><span class="sec-num">1</span> <span data-lang="id">Pendahuluan &amp; Komitmen Privasi</span><span data-lang="en">Introduction &amp; Privacy Commitment</span></h2>
+      <p data-lang="id">
+        Kebijakan Privasi ini menjelaskan bagaimana <strong>Pengurus KDMP Urung Pane (Fery Setiawan)</strong> selaku pengembang dan pengelola aplikasi <strong>KDMP Urung Pane</strong> mengumpulkan, menggunakan, menyimpan, melindungi, dan menghapus data pengguna saat menggunakan layanan belanja koperasi, pengantaran kurir, pengelolaan toko admin, dan verifikasi produk subsidi Desa Urung Pane.
+      </p>
+      <p data-lang="en">
+        This Privacy Policy explains how <strong>Pengurus KDMP Urung Pane (Fery Setiawan)</strong>, as the developer and operator of the <strong>KDMP Urung Pane</strong> app, collects, uses, stores, protects, and deletes user data across cooperative shopping, courier delivery, admin management, and subsidized product verification in Urung Pane Village.
+      </p>
+      <div class="callout callout-success" data-lang="id">
+        <strong>Tanpa Iklan &amp; Tanpa Penjualan Data:</strong> Aplikasi KDMP Urung Pane <strong>tidak menampilkan iklan Google AdMob</strong>, tidak memasang SDK pelacakan iklan, dan <strong>tidak pernah menjual atau menyewakan</strong> data pribadi Anda kepada pihak ketiga mana pun.
+      </div>
+      <div class="callout callout-success" data-lang="en">
+        <strong>No Ads &amp; No Data Selling:</strong> KDMP Urung Pane <strong>does not display Google AdMob ads</strong>, does not include ad-tracking SDKs, and <strong>never sells or rents</strong> your personal data to any third party.
+      </div>
+    </article>
+
+    <!-- 2. Data Dikumpulkan -->
+    <article class="card" id="data-dikumpulkan">
+      <h2><span class="sec-num">2</span> <span data-lang="id">Jenis Data yang Dikumpulkan &amp; Tujuan Penggunaan</span><span data-lang="en">Data Collected &amp; Purpose of Use</span></h2>
+      <p data-lang="id">Kami hanya mengumpulkan data yang diperlukan secara langsung agar fitur aplikasi berfungsi dengan baik dan akurat:</p>
+      <p data-lang="en">We only collect data strictly necessary for the app's core cooperative and delivery features:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr data-lang="id">
+              <th>Kategori Data</th>
+              <th>Rincian Data</th>
+              <th>Tujuan Penggunaan</th>
+            </tr>
+            <tr data-lang="en">
+              <th>Data Category</th>
+              <th>Specific Data</th>
+              <th>Purpose of Use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-lang="id">
+              <td><strong>Akun &amp; Autentikasi</strong></td>
+              <td>Nama lengkap, alamat email Google, UID akun, dan foto profil (opsional).</td>
+              <td>Autentikasi akun melalui <strong>Google Sign-In</strong>, pemisahan peran (Pelanggan, Kurir, Admin), serta personalisasi profil. Aplikasi tidak menyimpan kata sandi atau kode OTP.</td>
+            </tr>
+            <tr data-lang="en">
+              <td><strong>Account &amp; Auth</strong></td>
+              <td>Full name, Google email address, account UID, and optional profile photo.</td>
+              <td>Account sign-in via <strong>Google Sign-In</strong>, role separation (Customer, Courier, Admin), and profile display. The app never stores passwords or OTP codes.</td>
+            </tr>
+
+            <tr data-lang="id">
+              <td><strong>Kontak &amp; Alamat Pengiriman</strong></td>
+              <td>Nomor HP/WhatsApp, nama dusun, RT/RW, alamat lengkap, serta koordinat GPS (latitude/longitude) yang Anda tandai.</td>
+              <td>Menghubungi penerima saat pengantaran, menentukan jarak tempuh, menghitung ongkos kirim per kilometer, dan memandu kurir ke titik pengantaran.</td>
+            </tr>
+            <tr data-lang="en">
+              <td><strong>Contact &amp; Delivery Address</strong></td>
+              <td>Phone/WhatsApp number, hamlet (dusun), RT/RW, street address, and user-pinned GPS coordinates.</td>
+              <td>Coordinating deliveries, calculating delivery distance and shipping fees, and guiding couriers to the destination pin.</td>
+            </tr>
+
+            <tr data-lang="id">
+              <td><strong>Pesanan, Pembayaran &amp; Bukti</strong></td>
+              <td>Daftar barang pesanan, total transaksi, metode bayar (COD / QRIS Koperasi), foto bukti transfer QRIS, dan foto bukti serah-terima kurir.</td>
+              <td>Memproses pembelian, memverifikasi pelunasan QRIS, memantau riwayat transaksi, dan memberikan bukti pengiriman yang terpisah dari bukti pembayaran.</td>
+            </tr>
+            <tr data-lang="en">
+              <td><strong>Orders, Payments &amp; Proofs</strong></td>
+              <td>Ordered items, totals, payment method (COD / Cooperative QRIS), QRIS receipt image, and courier delivery proof photo.</td>
+              <td>Fulfilling orders, verifying QRIS payments, showing transaction history, and keeping delivery proof separate from QRIS receipts.</td>
+            </tr>
+
+            <tr data-lang="id">
+              <td><strong>Verifikasi Subsidi (Opsional)</strong></td>
+              <td>Nomor Kartu Keluarga (KK), NIK, nama kepala keluarga, jenis kelamin, hubungan keluarga, serta foto KK (opsional) jika mengajukan akses produk subsidi.</td>
+              <td>Memvalidasi kelayakan penerima dan kuota pembelian produk subsidi koperasi agar tepat sasaran. Nomor KK/NIK selalu disamarkan pada tampilan layar dan file ekspor.</td>
+            </tr>
+            <tr data-lang="en">
+              <td><strong>Subsidy Verification (Optional)</strong></td>
+              <td>Family Card (KK) number, NIK, household head name, gender, family relationship, and optional KK photo when applying for subsidized items.</td>
+              <td>Validating household eligibility and subsidy purchase quotas accurately. KK/NIK digits are masked across UI screens and exported files.</td>
+            </tr>
+
+            <tr data-lang="id">
+              <td><strong>Sesi Perangkat &amp; Preferensi</strong></td>
+              <td>ID perangkat acak internal, nama model perangkat, versi Android, versi aplikasi, catatan waktu masuk/keluar, tema tampilan, bahasa, dan pilihan notifikasi per akun.</td>
+              <td>Menampilkan daftar perangkat yang sedang login, mendukung fitur <em>"Keluar dari Perangkat Lain"</em>, dan menjaga agar pengaturan tema/bahasa setiap pengguna terpisah antar perangkat.</td>
+            </tr>
+            <tr data-lang="en">
+              <td><strong>Device Sessions &amp; Preferences</strong></td>
+              <td>Internal device session ID, device model, Android version, app version, sign-in/out timestamps, theme mode, language, and per-account notification toggles.</td>
+              <td>Showing active signed-in devices, enabling <em>"Sign Out Other Devices"</em>, and keeping theme/language preferences isolated per account across phones.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- 3. Izin Perangkat -->
+    <article class="card" id="izin-perangkat">
+      <h2><span class="sec-num">3</span> <span data-lang="id">Izin Perangkat yang Digunakan</span><span data-lang="en">Device Permissions Used</span></h2>
+      <p data-lang="id">Aplikasi meminta izin perangkat hanya saat Anda mengaktifkan fitur terkait (prinsip izin minimal):</p>
+      <p data-lang="en">The app requests hardware permissions only when you trigger the corresponding feature (least-privilege principle):</p>
+      <ul>
+        <li data-lang="id"><strong>Internet &amp; Status Jaringan (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Diperlukan untuk login Google, sinkronisasi katalog/stok, pengiriman pesanan, dan membaca status transaksi secara real-time.</li>
+        <li data-lang="en"><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Required for Google Sign-In, catalog/stock synchronization, order submission, and real-time order updates.</li>
+
+        <li data-lang="id"><strong>Lokasi / GPS (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> — Opsional):</strong> Hanya digunakan di latar depan saat Anda menekan tombol ambil lokasi/pin peta untuk menandai alamat pengiriman atau titik toko. Aplikasi tidak melacak lokasi Anda di latar belakang.</li>
+        <li data-lang="en"><strong>Location / GPS (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> — Optional):</strong> Accessed only in the foreground when you tap to capture a delivery map pin or store coordinates. No background location tracking is performed.</li>
+
+        <li data-lang="id"><strong>Kamera (<code>CAMERA</code> — Opsional):</strong> Digunakan hanya atas perintah Anda untuk memotret dokumen verifikasi KK atau foto bukti pengiriman oleh kurir.</li>
+        <li data-lang="en"><strong>Camera (<code>CAMERA</code> — Optional):</strong> Triggered only on user action to capture KK verification documents or courier delivery proof photos.</li>
+
+        <li data-lang="id"><strong>Galeri via Android Photo Picker (Tanpa Izin Penyimpanan Luas):</strong> Untuk memilih foto profil, bukti transfer QRIS, gambar produk/promo, atau foto KK dari galeri, aplikasi memakai pemilih foto resmi Android sehingga tidak meminta akses penuh ke penyimpanan perangkat Anda.</li>
+        <li data-lang="en"><strong>Gallery via Android Photo Picker (Zero Broad Storage Permission):</strong> Picking profile photos, QRIS payment receipts, product/promo images, or KK photos uses Android's privacy-preserving Photo Picker without requesting broad storage access.</li>
+
+        <li data-lang="id"><strong>Notifikasi (<code>POST_NOTIFICATIONS</code> — Opsional):</strong> Menampilkan pemberitahuan status pesanan, verifikasi QRIS, status pengajuan subsidi, promo, stok masuk, serta tugas admin/kurir. Anda dapat mematikan kategori tertentu kapan saja di menu Pengaturan.</li>
+        <li data-lang="en"><strong>Notifications (<code>POST_NOTIFICATIONS</code> — Optional):</strong> Delivers order status updates, QRIS verification alerts, subsidy updates, promos, restocks, and admin/courier tasks. Each category can be toggled off anytime in Settings.</li>
+      </ul>
+    </article>
+
+    <!-- 4. Pihak Ketiga -->
+    <article class="card" id="pihak-ketiga">
+      <h2><span class="sec-num">4</span> <span data-lang="id">Layanan Pihak Ketiga &amp; Integrasi Sistem</span><span data-lang="en">Third-Party Services &amp; Integrations</span></h2>
+      <p data-lang="id">Untuk menjalankan operasional koperasi secara aman dan andal, data diproses melalui layanan berikut sesuai perannya:</p>
+      <p data-lang="en">To operate cooperative transactions reliably and securely, data is processed through the following services:</p>
+      <ul>
+        <li data-lang="id"><strong>Google Firebase Authentication &amp; Cloud Firestore:</strong> Menangani autentikasi Google Sign-In yang aman serta penyimpanan data akun, pesanan, alamat, dan preferensi yang dilindungi aturan keamanan server (<em>Firestore Security Rules</em>). (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google</a>)</li>
+        <li data-lang="en"><strong>Google Firebase Authentication &amp; Cloud Firestore:</strong> Handles secure Google Sign-In and cloud storage for accounts, orders, addresses, and preferences enforced by server-side <em>Firestore Security Rules</em>. (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>)</li>
+
+        <li data-lang="id"><strong>Google Play Services Location:</strong> Membantu membaca titik koordinat GPS ketika Anda memilih lokasi pengiriman di peta.</li>
+        <li data-lang="en"><strong>Google Play Services Location:</strong> Assists in obtaining accurate GPS coordinates when you pin your delivery address on the map.</li>
+
+        <li data-lang="id"><strong>Bridge Sistem Koperasi SIGAP:</strong> Menyelaraskan daftar produk koperasi, pembaruan stok, validasi kuota penerima subsidi, serta pencatatan transaksi penjualan koperasi yang dikelola Admin resmi KDMP Urung Pane.</li>
+        <li data-lang="en"><strong>SIGAP Cooperative System Bridge:</strong> Syncs cooperative product catalogs, stock updates, subsidy family quota validation, and official cooperative sales records managed by authorized KDMP Urung Pane Admins.</li>
+
+        <li data-lang="id"><strong>WhatsApp (Hanya Saat Ditekan Manual):</strong> Tombol bantuan/pengaduan atau konfirmasi membuka aplikasi WhatsApp di perangkat Anda dengan draf pesan siap pakai. Aplikasi tidak pernah mengirim pesan WhatsApp secara otomatis tanpa persetujuan Anda.</li>
+        <li data-lang="en"><strong>WhatsApp (Manual User Action Only):</strong> Support or inquiry buttons open WhatsApp on your device with a prefilled draft message. The app never sends WhatsApp messages automatically in the background.</li>
+      </ul>
+    </article>
+
+    <!-- 5. Keamanan -->
+    <article class="card" id="keamanan">
+      <h2><span class="sec-num">5</span> <span data-lang="id">Keamanan, Pemisahan Peran &amp; Penyimpanan Data</span><span data-lang="en">Security, Role Isolation &amp; Data Protection</span></h2>
+      <ul>
+        <li data-lang="id"><strong>Enkripsi Transmisi:</strong> Seluruh komunikasi antara aplikasi Android dengan Firebase dan server koperasi berjalan melalui koneksi terenkripsi HTTPS/TLS.</li>
+        <li data-lang="en"><strong>Encrypted Transit:</strong> All communication between the Android app, Firebase, and cooperative endpoints uses HTTPS/TLS encryption.</li>
+
+        <li data-lang="id"><strong>Isolasi Akses per Akun:</strong> Aturan akses server memastikan setiap pelanggan hanya dapat melihat dan mengubah profil, perangkat, preferensi, dan pesanannya sendiri. Kurir hanya menerima detail pengantaran yang ditugaskan kepadanya dan tidak memiliki akses ke dokumen identitas KK/NIK atau riwayat login pelanggan lain.</li>
+        <li data-lang="en"><strong>Per-Account Access Isolation:</strong> Server rules ensure customers can only access and update their own profiles, devices, preferences, and orders. Couriers only view assigned delivery tasks and cannot inspect other users' KK/NIK data or login records.</li>
+
+        <li data-lang="id"><strong>Penyamaran Nomor KK &amp; NIK:</strong> Digit sensitif kependudukan disamarkan (contoh: <code>••••••••••••1234</code>) pada tampilan antarmuka, notifikasi, serta salinan data unduhan akun. Foto dokumen KK dapat dihapus sendiri oleh pelanggan melalui pengaturan setelah proses verifikasi selesai.</li>
+        <li data-lang="en"><strong>KK &amp; NIK Masking:</strong> Sensitive ID digits are masked (e.g., <code>••••••••••••1234</code>) across UI screens, notifications, and exported account files. Uploaded KK photos can be deleted directly by the customer after verification.</li>
+      </ul>
+    </article>
+
+    <!-- 6. Hak Pengguna & Penghapusan Data -->
+    <article class="card" id="hak-pengguna">
+      <h2><span class="sec-num">6</span> <span data-lang="id">Hak Pengguna, Ekspor Data &amp; Penghapusan Akun</span><span data-lang="en">User Rights, Data Export &amp; Account Deletion</span></h2>
+      <p data-lang="id">Anda memiliki kendali penuh atas data pribadi Anda di KDMP Urung Pane:</p>
+      <p data-lang="en">You retain full control over your personal data in KDMP Urung Pane:</p>
+      <ul>
+        <li data-lang="id"><strong>Perbarui Profil &amp; Alamat:</strong> Ubah nama, foto profil, nomor WhatsApp, alamat pengiriman, serta preferensi tema/bahasa/notifikasi kapan saja di menu <strong>Pengaturan</strong>.</li>
+        <li data-lang="en"><strong>Update Profile &amp; Addresses:</strong> Edit your name, photo, WhatsApp number, delivery addresses, and theme/language/notification settings anytime under <strong>Settings</strong>.</li>
+
+        <li data-lang="id"><strong>Unduh Salinan Data (JSON):</strong> Masuk ke <strong>Pengaturan &rarr; Privasi &amp; Data &rarr; Unduh Data Akun</strong> untuk menyimpan atau membagikan salinan data akun Anda (dengan KK/NIK tersamarkan) ke folder Downloads perangkat.</li>
+        <li data-lang="en"><strong>Download Account Copy (JSON):</strong> Go to <strong>Settings &rarr; Privacy &amp; Data &rarr; Download Account Data</strong> to save or share a safe JSON copy of your account data (with masked KK/NIK) to Downloads.</li>
+
+        <li data-lang="id"><strong>Kelola Sesi Perangkat:</strong> Pantau perangkat aktif dan cabut sesi perangkat lain melalui menu <strong>Pengaturan &rarr; Keamanan Akun &rarr; Keluar dari Perangkat Lain</strong>.</li>
+        <li data-lang="en"><strong>Manage Active Devices:</strong> Inspect active devices and sign out other sessions via <strong>Settings &rarr; Account &amp; Security &rarr; Sign Out Other Devices</strong>.</li>
+
+        <li data-lang="id"><strong>Hapus Akun &amp; Data Permanen (Dalam Aplikasi):</strong> Buka <strong>Pengaturan &rarr; Privasi &amp; Data &rarr; Ajukan Hapus Akun Permanen</strong> untuk menghapus profil, daftar alamat, preferensi, klaim subsidi, daftar perangkat, serta riwayat login Anda secara permanen.</li>
+        <li data-lang="en"><strong>Permanent Account &amp; Data Deletion (In-App):</strong> Open <strong>Settings &rarr; Privacy &amp; Data &rarr; Request Permanent Account Deletion</strong> to permanently delete your profile, saved addresses, preferences, subsidy claims, device sessions, and login logs.</li>
+      </ul>
+
+      <div class="callout callout-warn" data-lang="id">
+        <strong>Permintaan Hapus Akun dari Luar Aplikasi (Tanpa Instalasi):</strong> Jika Anda sudah menghapus aplikasi namun tetap ingin meminta penghapusan akun atau data tertentu, kirim email ke <a href="mailto:ferysetiawan331@gmail.com?subject=Permintaan%20Penghapusan%20Akun%20KDMP%20Urung%20Pane"><strong>ferysetiawan331@gmail.com</strong></a> menggunakan alamat email Google yang terdaftar beserta subjek <em>"Permintaan Penghapusan Akun KDMP Urung Pane"</em>. Permintaan akan diproses maksimal 7 hari kerja (catatan transaksi koperasi yang wajib disimpan untuk pembukuan sah koperasi akan dianonimkan/dipisahkan dari identitas pribadi Anda).
+      </div>
+      <div class="callout callout-warn" data-lang="en">
+        <strong>External Account Deletion Request (Web / Email):</strong> If you have already uninstalled the app and wish to request account or data deletion, send an email to <a href="mailto:ferysetiawan331@gmail.com?subject=Account%20Deletion%20Request%20-%20KDMP%20Urung%20Pane"><strong>ferysetiawan331@gmail.com</strong></a> from your registered Google email with the subject <em>"Account Deletion Request - KDMP Urung Pane"</em>. Requests are processed within 7 business days (any cooperative financial records required for legitimate bookkeeping will be anonymized/unlinked from your identity).
+      </div>
+    </article>
+
+    <!-- 7. Privasi Anak, Perubahan & Kontak -->
+    <article class="card" id="kontak">
+      <h2><span class="sec-num">7</span> <span data-lang="id">Privasi Anak, Pembaruan Kebijakan &amp; Kontak</span><span data-lang="en">Children's Privacy, Policy Updates &amp; Contact</span></h2>
+
+      <h3 data-lang="id">Privasi Anak di Bawah Umur</h3>
+      <h3 data-lang="en">Children's Privacy</h3>
+      <p data-lang="id">Layanan KDMP Urung Pane ditujukan bagi anggota koperasi dan masyarakat umum yang cakap melakukan transaksi belanja serta verifikasi kependudukan (usia 13 tahun ke atas atau di bawah pengawasan wali sah). Kami tidak secara sengaja mengumpulkan data pribadi dari anak di bawah usia 13 tahun tanpa persetujuan orang tua/wali.</p>
+      <p data-lang="en">KDMP Urung Pane is intended for cooperative members and residents eligible to place orders and verify household identity (age 13+ or under legal guardian supervision). We do not knowingly collect personal data from children under 13 without parental/guardian consent.</p>
+
+      <h3 data-lang="id">Pembaruan Kebijakan Privasi &amp; Sinkronisasi Versi Aplikasi</h3>
+      <h3 data-lang="en">Policy Updates &amp; App Version Sync</h3>
+      <p data-lang="id">Setiap kali ada pembaruan aplikasi yang menambah izin baru, integrasi layanan baru, atau perubahan pengelolaan data, halaman Kebijakan Privasi ini akan diperbarui bersamaan dengan rilis aplikasi terbaru dan dicatat pada tanggal berlaku di atas serta di dalam menu <strong>Pengaturan &rarr; Privasi &amp; Data</strong> dan <strong>Tentang Aplikasi</strong>.</p>
+      <p data-lang="en">Whenever an app update introduces new permissions, integrations, or data-handling changes, this Privacy Policy will be updated alongside the app release, reflected in the effective date above as well as in the app's <strong>Settings &rarr; Privacy &amp; Data</strong> and <strong>About App</strong> screens.</p>
+
+      <h3 data-lang="id">Hubungi Pengelola / Developer</h3>
+      <h3 data-lang="en">Contact the Developer / Cooperative</h3>
+      <div class="contact-box">
+        <div class="contact-tile">
+          <strong data-lang="id">Pengelola Resmi</strong>
+          <strong data-lang="en">Official Operator</strong>
+          Pengurus Koperasi Desa Merah Putih (KDMP) Urung Pane<br />
+          Developer: Fery Setiawan
+        </div>
+        <div class="contact-tile">
+          <strong data-lang="id">Email Dukungan &amp; Privasi</strong>
+          <strong data-lang="en">Support &amp; Privacy Email</strong>
+          <a href="mailto:ferysetiawan331@gmail.com">ferysetiawan331@gmail.com</a>
+        </div>
+        <div class="contact-tile">
+          <strong data-lang="id">Lokasi Koperasi</strong>
+          <strong data-lang="en">Cooperative Location</strong>
+          Desa Urung Pane, Indonesia
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <span data-lang="id">&copy; 2026 KDMP Urung Pane · Kebijakan Privasi Resmi · Diperbarui untuk Versi Aplikasi 1.0 (26 Desember 2026)</span>
+    <span data-lang="en">&copy; 2026 KDMP Urung Pane · Official Privacy Policy · Updated for App Version 1.0 (December 26, 2026)</span>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      if (lang === 'en') {
+        document.body.classList.add('lang-en');
+        document.documentElement.lang = 'en';
+        document.getElementById('btn-en').classList.add('active');
+        document.getElementById('btn-id').classList.remove('active');
+      } else {
+        document.body.classList.remove('lang-en');
+        document.documentElement.lang = 'id';
+        document.getElementById('btn-id').classList.add('active');
+        document.getElementById('btn-en').classList.remove('active');
+      }
+      try { localStorage.setItem('kdmp_privacy_lang', lang); } catch (e) {}
+    }
+    (function () {
+      try {
+        var saved = localStorage.getItem('kdmp_privacy_lang');
+        if (saved === 'en') setLang('en');
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
