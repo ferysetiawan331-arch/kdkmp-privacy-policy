@@ -74,8 +74,9 @@
     .topbar {
       background: linear-gradient(135deg, #b71c1c 0%, #c62828 45%, #1565c0 100%);
       color: #ffffff;
-      padding: 40px 20px 56px;
+      padding: 40px 20px 64px;
       position: relative;
+      z-index: 1;
     }
 
     .topbar-inner {
@@ -147,8 +148,10 @@
 
     .container {
       max-width: 920px;
-      margin: -30px auto 48px;
+      margin: -34px auto 48px;
       padding: 0 16px;
+      position: relative;
+      z-index: 2;
     }
 
     .meta-grid {
@@ -390,7 +393,7 @@
 
     @media (max-width: 600px) {
       .topbar {
-        padding: 28px 16px 46px;
+        padding: 28px 16px 52px;
       }
       .card {
         padding: 18px;
@@ -553,12 +556,12 @@
 
             <tr data-lang="id">
               <td><strong>Verifikasi Subsidi (Opsional)</strong></td>
-              <td>Nomor Kartu Keluarga (KK), NIK, nama kepala keluarga, jenis kelamin, hubungan keluarga, serta foto KK (opsional) jika mengajukan akses produk subsidi.</td>
+              <td>Nomor Kartu Keluarga (KK), NIK, nama kepala keluarga, jenis kelamin, dan hubungan keluarga jika mengajukan akses produk subsidi.</td>
               <td>Memvalidasi kelayakan penerima dan kuota pembelian produk subsidi koperasi agar tepat sasaran. Nomor KK/NIK selalu disamarkan pada tampilan layar dan file ekspor.</td>
             </tr>
             <tr data-lang="en">
               <td><strong>Subsidy Verification (Optional)</strong></td>
-              <td>Family Card (KK) number, NIK, household head name, gender, family relationship, and optional KK photo when applying for subsidized items.</td>
+              <td>Family Card (KK) number, NIK, household head name, gender, and family relationship when applying for subsidized items.</td>
               <td>Validating household eligibility and subsidy purchase quotas accurately. KK/NIK digits are masked across UI screens and exported files.</td>
             </tr>
 
@@ -589,11 +592,11 @@
         <li data-lang="id"><strong>Lokasi / GPS (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> — Opsional):</strong> Hanya digunakan di latar depan saat Anda menekan tombol ambil lokasi/pin peta untuk menandai alamat pengiriman atau titik toko. Aplikasi tidak melacak lokasi Anda di latar belakang.</li>
         <li data-lang="en"><strong>Location / GPS (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> — Optional):</strong> Accessed only in the foreground when you tap to capture a delivery map pin or store coordinates. No background location tracking is performed.</li>
 
-        <li data-lang="id"><strong>Kamera (<code>CAMERA</code> — Opsional):</strong> Digunakan hanya atas perintah Anda untuk memotret dokumen verifikasi KK atau foto bukti pengiriman oleh kurir.</li>
-        <li data-lang="en"><strong>Camera (<code>CAMERA</code> — Optional):</strong> Triggered only on user action to capture KK verification documents or courier delivery proof photos.</li>
+        <li data-lang="id"><strong>Kamera (<code>CAMERA</code> — Opsional):</strong> Digunakan hanya atas perintah Anda untuk memotret foto bukti pengiriman oleh kurir.</li>
+        <li data-lang="en"><strong>Camera (<code>CAMERA</code> — Optional):</strong> Triggered only on user action to capture courier delivery proof photos.</li>
 
-        <li data-lang="id"><strong>Galeri via Android Photo Picker (Tanpa Izin Penyimpanan Luas):</strong> Untuk memilih foto profil, bukti transfer QRIS, gambar produk/promo, atau foto KK dari galeri, aplikasi memakai pemilih foto resmi Android sehingga tidak meminta akses penuh ke penyimpanan perangkat Anda.</li>
-        <li data-lang="en"><strong>Gallery via Android Photo Picker (Zero Broad Storage Permission):</strong> Picking profile photos, QRIS payment receipts, product/promo images, or KK photos uses Android's privacy-preserving Photo Picker without requesting broad storage access.</li>
+        <li data-lang="id"><strong>Galeri via Android Photo Picker (Tanpa Izin Penyimpanan Luas):</strong> Untuk memilih foto profil, bukti transfer QRIS, atau gambar produk/promo dari galeri, aplikasi memakai pemilih foto resmi Android sehingga tidak meminta akses penuh ke penyimpanan perangkat Anda.</li>
+        <li data-lang="en"><strong>Gallery via Android Photo Picker (Zero Broad Storage Permission):</strong> Picking profile photos, QRIS payment receipts, or product/promo images uses Android's privacy-preserving Photo Picker without requesting broad storage access.</li>
 
         <li data-lang="id"><strong>Notifikasi (<code>POST_NOTIFICATIONS</code> — Opsional):</strong> Menampilkan pemberitahuan status pesanan, verifikasi QRIS, status pengajuan subsidi, promo, stok masuk, serta tugas admin/kurir. Anda dapat mematikan kategori tertentu kapan saja di menu Pengaturan.</li>
         <li data-lang="en"><strong>Notifications (<code>POST_NOTIFICATIONS</code> — Optional):</strong> Delivers order status updates, QRIS verification alerts, subsidy updates, promos, restocks, and admin/courier tasks. Each category can be toggled off anytime in Settings.</li>
@@ -630,8 +633,8 @@
         <li data-lang="id"><strong>Isolasi Akses per Akun:</strong> Aturan akses server memastikan setiap pelanggan hanya dapat melihat dan mengubah profil, perangkat, preferensi, dan pesanannya sendiri. Kurir hanya menerima detail pengantaran yang ditugaskan kepadanya dan tidak memiliki akses ke dokumen identitas KK/NIK atau riwayat login pelanggan lain.</li>
         <li data-lang="en"><strong>Per-Account Access Isolation:</strong> Server rules ensure customers can only access and update their own profiles, devices, preferences, and orders. Couriers only view assigned delivery tasks and cannot inspect other users' KK/NIK data or login records.</li>
 
-        <li data-lang="id"><strong>Penyamaran Nomor KK &amp; NIK:</strong> Digit sensitif kependudukan disamarkan (contoh: <code>••••••••••••1234</code>) pada tampilan antarmuka, notifikasi, serta salinan data unduhan akun. Foto dokumen KK dapat dihapus sendiri oleh pelanggan melalui pengaturan setelah proses verifikasi selesai.</li>
-        <li data-lang="en"><strong>KK &amp; NIK Masking:</strong> Sensitive ID digits are masked (e.g., <code>••••••••••••1234</code>) across UI screens, notifications, and exported account files. Uploaded KK photos can be deleted directly by the customer after verification.</li>
+        <li data-lang="id"><strong>Penyamaran Nomor KK &amp; NIK:</strong> Digit sensitif kependudukan disamarkan (contoh: <code>••••••••••••1234</code>) pada tampilan antarmuka, notifikasi, serta salinan data unduhan akun.</li>
+        <li data-lang="en"><strong>KK &amp; NIK Masking:</strong> Sensitive ID digits are masked (e.g., <code>••••••••••••1234</code>) across UI screens, notifications, and exported account files.</li>
       </ul>
     </article>
 
